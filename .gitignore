@@ -1,0 +1,5 @@
+﻿.venv/
+starter/.venv/
+__pycache__/
+*.bak
+.bedrock_agentcore.yaml
